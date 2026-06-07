@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Startup - Colorlib Clone</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <style>
+        /* Exact Colors & Visual Sections matching the screenshots */
+        .hero-section {
+            background: linear-gradient(rgba(26, 23, 40, 0.85), rgba(26, 23, 40, 0.85)), url('https://images.unsplash.com/photo-1531403009284-440f080d1e12?w=1600') no-repeat center center/cover;
+            min-vh: 100vh;
+        }
+        .btn-custom-red {
+            background-color: #ff4a57;
+            color: white;
+            border: none;
+            padding: 12px 30px;
+            font-weight: 600;
+        }
+        .btn-custom-red:hover {
+            background-color: #e03b47;
+            color: white;
+        }
+        .nav-link {
+            color: #ffffff !important;
+            font-weight: 500;
+        }
+        .nav-link:hover, .nav-link.active {
+            color: #ff4a57 !important;
+        }
+        .service-icon {
+            font-size: 2.5rem;
+            color: #4b38df;
+        }
+        .testimonial-bg {
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('https://images.unsplash.com/photo-1497366216548-37526070297c?w=1600') no-repeat center center/cover;
+            color: white;
+        }
+        .footer-bg {
+            background-color: #12111a;
+        }
+        .social-icon {
+            width: 40px;
+            height: 40px;
+            background: rgba(255,255,255,0.1);
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            color: white;
+            text-decoration: none;
+        }
+        .social-icon:hover {
+            background: #ff4a57;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-dark position-absolute w-100 py-3 z-3 bg-transparent">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center fw-bold fs-3" href="#">
+                <i class="bi bi-lightning-fill text-primary me-1"></i>Startup
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-3">
+                    <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Portfolio</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Pages</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-menu-item p-2 text-dark text-decoration-none d-block" href="#">About</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Blog</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-menu-item p-2 text-dark text-decoration-none d-block" href="#">Blog Grid</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+                </ul>
+                <a href="#" class="btn btn-outline-light rounded-0 px-4 py-2 fw-medium">Say Hello</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="hero-section text-white d-flex align-items-center min-vh-100 pt-5">
+        <div class="container pt-5">
+            <div class="row min-vh-100 align-items-center">
+                <div class="col-lg-8 col-md-10">
+                    <h1 class="display-3 fw-bold mb-4 lh-base" style="letter-spacing: -1px;">
+                        Startup you can build a website online using the Bootstrap builder.
+                    </h1>
+                    <div class="mt-5">
+                        <a href="#" class="btn btn-custom-red text-uppercase rounded-1 shadow-lg">Visit Our Works</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES INTRO -->
+    <section class="py-5 bg-white text-center">
+        <div class="container py-5">
+            <span class="text-primary fw-medium small text-uppercase">Services</span>
+            <div class="row justify-content-center mt-3">
+                <div class="col-lg-8">
+                    <h2 class="fw-normal text-dark display-6 lh-base">
+                        With more than 20 years of experience we can deliver the best product design.
+                    </h2>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SPLIT CONTENT SECTION (Image Left, Text Right) -->
+    <section class="py-0 overflow-hidden bg-light">
+        <div class="container-fluid p-0">
+            <div class="row g-0 align-items-center">
+                <div class="col-lg-6">
+                    <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=900" class="w-100 object-fit-cover" style="min-height: 500px;" alt="Team Work">
+                </div>
+                <div class="col-lg-6 p-5 p-md-5 mx-auto" style="max-width: 550px;">
+                    <p class="text-secondary leading-relaxed mb-4">
+                        Efficiently unleash cross-media tour function information without cross action media value. Quickly maximize timely deliverables for real-time schemas.
+                    </p>
+                    <p class="text-secondary mb-5">
+                        *Function information without cross action media value.
+                    </p>
+                    <a href="#" class="btn btn-custom-red text-uppercase rounded-1">About Us</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FEATURED WORKS GRID -->
+    <section class="py-5 text-center bg-white">
+        <div class="container py-5">
+            <h2 class="display-5 fw-bold text-dark">Featured Works</h2>
+            <div class="row justify-content-center mb-5 mt-2">
+                <div class="col-md-7">
+                    <p class="text-muted">Tour function information without cross action media value quickly maximize timely deliverables.</p>
+                </div>
+            </div>
+            <!-- Grid of 6 Images as seen in scroll -->
+            <div class="row g-4">
+                <div class="col-md-4 col-sm-6"><img src="https://images.unsplash.com/photo-1512428559087-560fa5ceab42?w=500" class="img-fluid w-100 rounded shadow-sm" alt="Work 1"></div>
+                <div class="col-md-4 col-sm-6"><img src="https://images.unsplash.com/photo-1551434678-e076c223a692?w=500" class="img-fluid w-100 rounded shadow-sm" alt="Work 2"></div>
+                <div class="col-md-4 col-sm-6"><img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=500" class="img-fluid w-100 rounded shadow-sm" alt="Work 3"></div>
+                <div class="col-md-4 col-sm-6"><img src="https://images.unsplash.com/photo-1531403009284-440f080d1e12?w=500" class="img-fluid w-100 rounded shadow-sm" alt="Work 4"></div>
+                <div class="col-md-4 col-sm-6"><img src="https://images.unsplash.com/photo-1542744094-3a31f103e35f?w=500" class="img-fluid w-100 rounded shadow-sm" alt="Work 5"></div>
+                <div class="col-md-4 col-sm-6"><img src="https://images.unsplash.com/photo-1513542789411-b6a5d4f31634?w=500" class="img-fluid w-100 rounded shadow-sm" alt="Work 6"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- HOW WE WORK SECTION (Text Left, VR/Image Right) -->
+    <section class="py-5 bg-light">
+        <div class="container py-5">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-5">
+                    <h2 class="display-5 fw-bold mb-4">How we work</h2>
+                    <p class="text-secondary fs-5 mb-4">"Function information without cross action media value."</p>
+                    <p class="text-muted mb-4">Efficiently unleash cross-media tour function information without cross action media value. Quickly maximize timely deliverables for real-time schemas.</p>
+                    <a href="#" class="text-decoration-none text-dark fw-bold d-flex align-items-center gap-2 mt-4">
+                        <i class="bi bi-play-circle-fill text-primary fs-3"></i> Watch Video
+                    </a>
+                </div>
+                <div class="col-lg-7">
+                    <img src="https://images.unsplash.com/photo-1593508512255-86ab42a8e620?w=800" class="img-fluid rounded shadow-lg" alt="VR Experience">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TEAM SECTION -->
+    <section class="py-5 bg-white text-center">
+        <div class="container py-5">
+            <div class="row g-4">
+                <!-- Member 1 -->
+                <div class="col-md-3 col-sm-6">
+                    <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=400" class="img-fluid rounded mb-3" alt="Brandon">
+                    <h5 class="fw-bold mb-1">Brandon Yeald</h5>
+                    <small class="text-muted">Founder & CEO</small>
+                </div>
+                <!-- Member 2 -->
+                <div class="col-md-3 col-sm-6">
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400" class="img-fluid rounded mb-3" alt="Calvin">
+                    <h5 class="fw-bold mb-1">Calvin Anderson</h5>
+                    <small class="text-muted">Graphics Designer</small>
+                </div>
+                <!-- Member 3 -->
+                <div class="col-md-3 col-sm-6">
+                    <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400" class="img-fluid rounded mb-3" alt="Roman">
+                    <h5 class="fw-bold mb-1">Roman Solo</h5>
+                    <small class="text-muted">Wordpress Developer</small>
+                </div>
+                <!-- Member 4 -->
+                <div class="col-md-3 col-sm-6">
+                    <img src="https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?w=400" class="img-fluid rounded mb-3" alt="Yeald">
+                    <h5 class="fw-bold mb-1">Yeald Kin</h5>
+                    <small class="text-muted">Software Engineer</small>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS (Dark Overlay Background) -->
+    <section class="testimonial-bg py-5 text-center">
+        <div class="container py-5">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <i class="bi bi-quote display-1 text-muted d-block mb-3"></i>
+                    <p class="fs-4 lh-base mb-4">
+                        Donec imperdiet congue orci consequat mattis. Donec rutrum porttitor sollicitudin. Pellentesque id dolor tempor sapien feugiat ultrices nec sed neque. Fusce ac mattis nulla. Morbi eget ornare dui.
+                    </p>
+                    <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100" class="rounded-circle mb-2 border border-2 border-white" style="width: 60px; height: 60px; object-fit: cover;" alt="Robert">
+                    <h6 class="fw-bold mb-0">Robert Thomson</h6>
+                    <small class="text-white-50">Business Owner</small>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GET IN TOUCH / CONTACT FORM -->
+    <section class="py-5 bg-light text-center">
+        <div class="container py-5" style="max-width: 750px;">
+            <h2 class="display-5 fw-bold text-dark mb-3">Get in Touch</h2>
+            <p class="text-muted mb-5">Your function information without cross action media value quickly maximize timely deliverables.</p>
+            
+            <form>
+                <div class="row g-3 mb-3">
+                    <div class="col-md-6">
+                        <input type="text" class="form-control rounded-1 p-3 border-0 shadow-sm" placeholder="Your Name">
+                    </div>
+                    <div class="col-md-6">
+                        <input type="email" class="form-control rounded-1 p-3 border-0 shadow-sm" placeholder="Email">
+                    </div>
+                </div>
+                <div class="mb-3">
+                    <input type="text" class="form-control rounded-1 p-3 border-0 shadow-sm" placeholder="Subject">
+                </div>
+                <div class="mb-4">
+                    <textarea class="form-control rounded-1 p-3 border-0 shadow-sm" rows="5" placeholder="Message"></textarea>
+                </div>
+                <button type="submit" class="btn btn-custom-red text-uppercase px-5 py-3 rounded-1 shadow">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer-bg text-white pt-5 pb-4">
+        <div class="container">
+            <div class="d-flex flex-column flex-md-row justify-content-between align-items-center border-bottom border-secondary pb-4 mb-4 text-center text-md-start">
+                <div class="d-flex align-items-center mb-3 mb-md-0 fs-3 fw-bold">
+                    <i class="bi bi-lightning-fill text-primary me-1"></i>Startup
+                </div>
+                <div class="d-flex gap-4 my-3 my-md-0 flex-wrap justify-content-center">
+                    <a href="#" class="text-white-50 text-decoration-none small">About</a>
+                    <a href="#" class="text-white-50 text-decoration-none small">Services</a>
+                    <a href="#" class="text-white-50 text-decoration-none small">Portfolio</a>
+                    <a href="#" class="text-white-50 text-decoration-none small">Pages</a>
+                    <a href="#" class="text-white-50 text-decoration-none small">Blog</a>
+                    <a href="#" class="text-white-50 text-decoration-none small">Contact</a>
+                </div>
+                <div class="d-flex gap-2">
+                    <a href="#" class="social-icon"><i class="bi bi-facebook"></i></a>
+                    <a href="#" class="social-icon"><i class="bi bi-twitter-x"></i></a>
+                    <a href="#" class="social-icon"><i class="bi bi-instagram"></i></a>
+                    <a href="#" class="social-icon"><i class="bi bi-google"></i></a>
+                </div>
+            </div>
+            <div class="text-center text-white-50 small">
+                <p class="mb-0">Copyright &copy;2026 All rights reserved | This template is made with <i class="bi bi-heart-fill text-danger"></i> by <a href="#" class="text-primary text-decoration-none">Colorlib</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
